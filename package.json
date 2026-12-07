@@ -1,0 +1,53 @@
+{
+  "name": "korean-crypto-market",
+  "version": "1.0.0",
+  "description": "암호화폐 통합 시세와 김치프리미엄을 조회하는 Node.js 라이브러리 | Aggregated crypto prices and the kimchi premium for Korean markets.",
+  "keywords": [
+    "korean",
+    "korea",
+    "crypto-market",
+    "kimchi-premium",
+    "bitcoin-price",
+    "암호화폐시세",
+    "김치프리미엄",
+    "비트코인시세",
+    "코인시세",
+    "가상자산",
+    "시세비교",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/crypto_market?utm_source=npm&utm_medium=lib&utm_campaign=korean-crypto-market",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-crypto-market.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-crypto-market/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
