@@ -1,6 +1,6 @@
 {
   "name": "korean-crypto-market",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "암호화폐 통합 시세와 김치프리미엄을 조회하는 Node.js 라이브러리 | Aggregated crypto prices and the kimchi premium for Korean markets.",
   "keywords": [
     "korean",
